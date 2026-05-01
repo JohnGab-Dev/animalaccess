@@ -1,0 +1,140 @@
+<?= $this->extend('layouts/clinicLayout')?>
+<?= $this->Section('content')?>
+
+<?= $this->include('components/toastify')?>
+<nav class="w-full h-16 bg-white shadow-md flex items-center justify-between fixed top-0 px-4 md:px-10 lg:px-20 flex-shrink-0">
+       
+    <div class="w-auto h-auto flex items-center gap-2">
+        <span class=" h-full flex items-center gap-1">
+            <img src="<?= base_url('assets/aavc_logoB.png')?>" alt="" class="img-nav w-8 md:w-10"><h1></h1>
+            <h1 class=" text-xl text-blue-600 font-semibold mt-2">animal access</h1>
+        </span>
+    </div>
+    <a href="/clinic/dashboard"><button class="px-3 py-1 rounded-lg bg-black text-white hover:bg-neutral-700 duration-300 text-sm font-medium active:opacity-80"><i class="fa-solid fa-arrow-left"></i> <span class="hidden lg:inline"><?= session()->get('user')['userType'] == 'vet_owner' || session()->get('user')['userType'] == 'admin' ? 'Back to dashboard' : 'Back'?></span></button></a>
+     
+</nav>
+
+<div class=" w-full h-screen flex flex-col md:flex-row items-center justify-center bg-neutral-200 pt-20 pb-4 px-3 lg:px-10 font-medium gap-2 md:gap-0">
+    <?= $this->include('components/archiveNav')?>
+
+    <div class="w-full lg:w-4/5 h-full border bg-white rounded-lg md:rounded-r-lg p-4 text-sm overflow-y-auto">
+        <div class="w-full h-auto flex items-center justify-between pb-1">
+            <h1 class="text-base">Notifications</h1>
+            <button onclick="delnotif()" class="px-2 py-1 bg-neutral-500 hover:bg-neutral-700 text-white rounded-md text-sm"><i class="fa-solid fa-broom"></i> Clear All</button>
+            
+        </div>
+        <div class="w-full h-10 border bg-slate-200 rounded-full has-[input:focus]:border-blue-600 has-[input:focus]:border-2 flex items-center px-4 flex-shrink-0 mb-2">
+            <input type="search" name="search"  onkeyup="myFunction()" class="searchbar py-1 px-1 w-full outline-none bg-slate-200" placeholder="Search here...." onkeyup="Search()" autofocus>
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </div>
+        <table class="myTable dataTable w-full display duration-300">
+            <thead>
+                <tr class="text-left">
+                    <th>Date</th>
+                    <th>Title</th>
+                    <th>Message</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody class="contents text-sm">
+            <?php 
+                if(!empty($notifs)):
+            ?>
+                <?php 
+                    foreach($notifs as $notif):
+                    ?>
+                    <td><?= date('F j, Y', strtotime(esc($notif['created_at'])))?></td>
+                    <td><?= esc($notif['notifTitle'])?></td>
+                    <td class=""><?= esc($notif['notifMsg'])?></td>
+                    <td class=""><span class="text-xs px-1 rounded-md <?= $notif['notifStatus'] == 'READ' ? 'bg-green-200 text-green-600' : 'bg-yellow-200 text-yellow-600'?>"><?= esc($notif['notifStatus'])?></span></td>
+                </tr>
+                <?php 
+                endforeach
+            ;?> 
+            <?php
+                else:
+            ?>
+                <tr>
+                    <td colspan="6" class="text-center">No notifications found!</td>
+                </tr>
+            <?php 
+                endif;
+            ?>
+            </tbody>
+        </table>
+        <?php
+            if (!isset($_GET['search']) && isset($count_of_all)):
+                $page = isset($_GET['page']) ? (int) $_GET['page'] : 0;
+                if ($page < 0) $page = 0;
+                $total_pages = ceil($count_of_all / 10);
+                $display_page = $page + 1;
+            ?>
+            <div class="w-full h-auto flex items-center justify-between gap-1 mt-4">
+                <h1>
+                    Showing page <?= $display_page ?> of <?= $total_pages ?> (<?= $count_of_all ?> entries)
+                </h1>
+                <div class="w-auto flex items-center gap-1">
+                    <!-- Previous -->
+                    <?php if ($page > 0): ?>
+                        <a href="/clinic/notif?page=<?= $page - 1 ?>">
+                            <button class="px-2 py-1 text-blue-600 font-medium text-sm active:opacity-80 hover:text-black "><i class="fa-solid fa-chevron-left"></i> Previous </button>
+                        </a>
+                    <?php endif; ?>
+                    <!-- Next -->
+                    <?php if ($page < $total_pages - 1): ?>
+                        <a href="/clinic/notif?page=<?= $page + 1 ?>">
+                            <button class="px-2 py-1 text-blue-600 font-medium text-sm active:opacity-80 hover:text-black ">Next <i class="fa-solid fa-chevron-right"></i></button>
+                        </a>
+                    <?php endif; ?>
+                </div>
+            </div>
+        <?php endif; ?>
+    </div>
+</div>
+
+<script>
+    function myFunction() {
+        var input, filter, table, tbody, tr, td, i, j, txtValue, found;
+        input = document.querySelector(".searchbar");
+        filter = input.value.toUpperCase();
+        table = document.querySelector(".myTable");
+        tbody = table.getElementsByTagName("tbody")[0]; // only target tbody
+        tr = tbody.getElementsByTagName("tr");
+
+        // Loop through tbody rows
+        for (i = 0; i < tr.length; i++) {
+            td = tr[i].getElementsByTagName("td");
+            found = false;
+
+            // Loop through all cells in the row
+            for (j = 0; j < td.length; j++) {
+            if (td[j]) {
+                txtValue = td[j].textContent || td[j].innerText;
+                if (txtValue.toUpperCase().indexOf(filter) > -1) {
+                found = true;
+                break;
+                }
+            }
+            }
+
+            // Show row if any cell matches
+            tr[i].style.display = found ? "" : "none";
+        }
+    }
+    function delnotif(){
+        Swal.fire({
+            title: "Are you sure you want to clear all notifications?",
+            showDenyButton: true,
+            showCancelButton: false,
+            confirmButtonText: "Yes",
+            denyButtonText: `No, cancel it`
+        }).then((result) => {
+            if (result.isConfirmed) {
+                window.location.href = "/clinic/archives/clear-notif";
+            }
+        });
+    }
+
+</script>
+
+<?= $this->endSection()?>

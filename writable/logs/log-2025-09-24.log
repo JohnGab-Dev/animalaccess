@@ -1,0 +1,1030 @@
+DEBUG - 2025-09-24 00:14:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 02:36:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-09-24 02:37:41 --> CSRF token verified.
+DEBUG - 2025-09-24 02:37:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 02:37:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-09-24 02:37:47 --> CSRF token verified.
+DEBUG - 2025-09-24 02:37:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 02:37:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-09-24 02:37:54 --> CSRF token verified.
+DEBUG - 2025-09-24 02:37:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 02:37:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 02:37:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 02:37:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 02:38:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 02:41:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 02:53:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 02:53:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 02:53:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 02:53:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 02:53:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 02:53:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 02:53:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 02:53:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 02:55:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 03:10:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 03:10:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 03:10:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 03:10:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 03:10:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 03:11:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 03:11:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 03:15:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 03:16:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 03:17:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 03:21:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 03:21:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-09-24 03:22:44 --> ErrorException: Undefined variable $pdfContent
+[Method: GET, Route: clinic/pdf]
+in APPPATH\Controllers\ReportController.php on line 325.
+ 1 APPPATH\Controllers\ReportController.php(325): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $pdfContent', 'C:\\xampp\\htdocs\\capstone\\app\\Controllers\\ReportController.php', 325)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReportController->pdf()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportController))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\capstone\\public\\index.php')
+CRITICAL - 2025-09-24 03:22:47 --> ErrorException: Undefined variable $pdfContent
+[Method: GET, Route: clinic/pdf]
+in APPPATH\Controllers\ReportController.php on line 325.
+ 1 APPPATH\Controllers\ReportController.php(325): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $pdfContent', 'C:\\xampp\\htdocs\\capstone\\app\\Controllers\\ReportController.php', 325)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReportController->pdf()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportController))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\capstone\\public\\index.php')
+CRITICAL - 2025-09-24 03:22:51 --> ErrorException: Undefined variable $pdfContent
+[Method: GET, Route: clinic/pdf]
+in APPPATH\Controllers\ReportController.php on line 325.
+ 1 APPPATH\Controllers\ReportController.php(325): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $pdfContent', 'C:\\xampp\\htdocs\\capstone\\app\\Controllers\\ReportController.php', 325)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReportController->pdf()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportController))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\capstone\\public\\index.php')
+DEBUG - 2025-09-24 03:22:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 03:22:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-09-24 03:22:56 --> ErrorException: Undefined variable $pdfContent
+[Method: GET, Route: clinic/pdf]
+in APPPATH\Controllers\ReportController.php on line 325.
+ 1 APPPATH\Controllers\ReportController.php(325): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $pdfContent', 'C:\\xampp\\htdocs\\capstone\\app\\Controllers\\ReportController.php', 325)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReportController->pdf()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportController))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\capstone\\public\\index.php')
+CRITICAL - 2025-09-24 03:22:58 --> ErrorException: Undefined variable $pdfContent
+[Method: GET, Route: clinic/pdf]
+in APPPATH\Controllers\ReportController.php on line 325.
+ 1 APPPATH\Controllers\ReportController.php(325): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $pdfContent', 'C:\\xampp\\htdocs\\capstone\\app\\Controllers\\ReportController.php', 325)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReportController->pdf()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportController))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\capstone\\public\\index.php')
+DEBUG - 2025-09-24 03:26:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 03:54:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 03:54:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 03:54:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 04:13:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 05:02:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 05:07:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 05:07:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 05:07:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 05:07:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-09-24 05:07:26 --> ErrorException: Undefined array key "cols"
+[Method: GET, Route: clinic/pdf/common-cases]
+in VENDORPATH\tecnickcom\tcpdf\tcpdf.php on line 16703.
+ 1 VENDORPATH\tecnickcom\tcpdf\tcpdf.php(16703): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "cols"', 'C:\\xampp\\htdocs\\capstone\\vendor\\tecnickcom\\tcpdf\\tcpdf.php', 16703)
+ 2 VENDORPATH\tecnickcom\tcpdf\tcpdf.php(17464): TCPDF->getHtmlDomArray('<table border="0" cellpadding="5"><tr style="background-color:#191970; font-weight:bold; color:white;"><th width="5%">No.<marker style="font-size:0"/></th><th width="30%">Service<marker style="font-size:0"/></th><th width="30%">Category<marker style="font-size:0"/></th><th width="20%">No. Conducted<marker style="font-size:0"/></th> th width="15%">Percentage<marker style="font-size:0"/></th></tr><tr style="border-bottom: 1px solid black;">&nbsp; td style="border-bottom: 1px solid black;">1<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">Deworming<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">Deworming<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">12<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">0%<marker style="font-size:0"/></td></tr><tr style="border-bottom: 1px solid black;">&nbsp; td style="border-bottom: 1px solid black;">2<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">6 in 1 vaccine<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">Vaccination<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">7<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">0%<marker style="font-size:0"/></td></tr><tr style="border-bottom: 1px solid black;">&nbsp; td style="border-bottom: 1px solid black;">3<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">General Check-up<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">Consultation<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">4<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">0%<marker style="font-size:0"/></td></tr><tr style="border-bottom: 1px solid black;">&nbsp; td style="border-bottom: 1px solid black;">4<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">Dental Cleaning<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">Treatment<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">1<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">0%<marker style="font-size:0"/></td></tr><tr style="border-bottom: 1px solid black;">&nbsp; td style="border-bottom: 1px solid black;">5<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">Soft Tissue Surgery<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">Surgery<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">1<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">0%<marker style="font-size:0"/></td></tr><tr style="border-bottom: 1px solid black;">&nbsp; td style="border-bottom: 1px solid black;">6<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">Full-Service Grooming<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">Grooming<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">1<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">0%<marker style="font-size:0"/></td></tr><tr style="border-bottom: 1px solid black;">&nbsp; td style="border-bottom: 1px solid black;">7<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">Mohawk Cut<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">Grooming<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">0<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">0%<marker style="font-size:0"/></td></tr><tr style="border-bottom: 1px solid black;">&nbsp; td style="border-bottom: 1px solid black;">8<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">5 in 1 Vaccination<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">Vaccination<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">0<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">0%<marker style="font-size:0"/></td></tr><tr style="border-bottom: 1px solid black;">&nbsp; td style="border-bottom: 1px solid black;">9<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">Spay and Neuter Surgery<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">Laboratory<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">0<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">0%<marker style="font-size:0"/></td></tr><tr style="border-bottom: 1px solid black;">&nbsp; td style="border-bottom: 1px solid black;">10<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">Microchipping<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">Surgery<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">0<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">0%<marker style="font-size:0"/></td></tr><tr style="border-bottom: 1px solid black;">&nbsp; td style="border-bottom: 1px solid black;">11<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">Emergency Care<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">Consultation<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">0<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">0%<marker style="font-size:0"/></td></tr><tr style="border-bottom: 1px solid black;">&nbsp; td style="border-bottom: 1px solid black;">12<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">X-ray and Diagnostic Imaging<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">Laboratory<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">0<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">0%<marker style="font-size:0"/></td></tr><tr style="border-bottom: 1px solid black;">&nbsp; td style="border-bottom: 1px solid black;">13<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">Laboratory Testing<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">Laboratory<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">0<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">0%<marker style="font-size:0"/></td></tr></table>')
+ 3 APPPATH\Controllers\ReportController.php(352): TCPDF->writeHTML('<table border="0" cellpadding="5">
+                    <tr style="background-color:#191970; font-weight:bold; color:white;">
+                        <th width="5%">No.</th>
+                        <th width="30%">Service</th>
+                        <th width="30%">Category</th>
+                        <th width="20%">No. Conducted</th>
+                        th width="15%">Percentage</th>
+                    </tr><tr style="border-bottom: 1px solid black;">
+                        td style="border-bottom: 1px solid black;">1</td>
+                        <td style="border-bottom: 1px solid black;">Deworming</td>
+                        <td style="border-bottom: 1px solid black;">Deworming</td>
+                        <td style="border-bottom: 1px solid black;">12</td>
+                        <td style="border-bottom: 1px solid black;">0%</td>
+                    </tr><tr style="border-bottom: 1px solid black;">
+                        td style="border-bottom: 1px solid black;">2</td>
+                        <td style="border-bottom: 1px solid black;">6 in  1 vaccine</td>
+                        <td style="border-bottom: 1px solid black;">Vaccination</td>
+                        <td style="border-bottom: 1px solid black;">7</td>
+                        <td style="border-bottom: 1px solid black;">0%</td>
+                    </tr><tr style="border-bottom: 1px solid black;">
+                        td style="border-bottom: 1px solid black;">3</td>
+                        <td style="border-bottom: 1px solid black;">General Check-up</td>
+                        <td style="border-bottom: 1px solid black;">Consultation</td>
+                        <td style="border-bottom: 1px solid black;">4</td>
+                        <td style="border-bottom: 1px solid black;">0%</td>
+                    </tr><tr style="border-bottom: 1px solid black;">
+                        td style="border-bottom: 1px solid black;">4</td>
+                        <td style="border-bottom: 1px solid black;">Dental Cleaning</td>
+                        <td style="border-bottom: 1px solid black;">Treatment</td>
+                        <td style="border-bottom: 1px solid black;">1</td>
+                        <td style="border-bottom: 1px solid black;">0%</td>
+                    </tr><tr style="border-bottom: 1px solid black;">
+                        td style="border-bottom: 1px solid black;">5</td>
+                        <td style="border-bottom: 1px solid black;">Soft Tissue Surgery</td>
+                        <td style="border-bottom: 1px solid black;">Surgery</td>
+                        <td style="border-bottom: 1px solid black;">1</td>
+                        <td style="border-bottom: 1px solid black;">0%</td>
+                    </tr><tr style="border-bottom: 1px solid black;">
+                        td style="border-bottom: 1px solid black;">6</td>
+                        <td style="border-bottom: 1px solid black;">Full-Service Grooming</td>
+                        <td style="border-bottom: 1px solid black;">Grooming</td>
+                        <td style="border-bottom: 1px solid black;">1</td>
+                        <td style="border-bottom: 1px solid black;">0%</td>
+                    </tr><tr style="border-bottom: 1px solid black;">
+                        td style="border-bottom: 1px solid black;">7</td>
+                        <td style="border-bottom: 1px solid black;">Mohawk Cut</td>
+                        <td style="border-bottom: 1px solid black;">Grooming</td>
+                        <td style="border-bottom: 1px solid black;">0</td>
+                        <td style="border-bottom: 1px solid black;">0%</td>
+                    </tr><tr style="border-bottom: 1px solid black;">
+                        td style="border-bottom: 1px solid black;">8</td>
+                        <td style="border-bottom: 1px solid black;">5 in 1 Vaccination</td>
+                        <td style="border-bottom: 1px solid black;">Vaccination</td>
+                        <td style="border-bottom: 1px solid black;">0</td>
+                        <td style="border-bottom: 1px solid black;">0%</td>
+                    </tr><tr style="border-bottom: 1px solid black;">
+                        td style="border-bottom: 1px solid black;">9</td>
+                        <td style="border-bottom: 1px solid black;">Spay and Neuter Surgery</td>
+                        <td style="border-bottom: 1px solid black;">Laboratory</td>
+                        <td style="border-bottom: 1px solid black;">0</td>
+                        <td style="border-bottom: 1px solid black;">0%</td>
+                    </tr><tr style="border-bottom: 1px solid black;">
+                        td style="border-bottom: 1px solid black;">10</td>
+                        <td style="border-bottom: 1px solid black;">Microchipping</td>
+                        <td style="border-bottom: 1px solid black;">Surgery</td>
+                        <td style="border-bottom: 1px solid black;">0</td>
+                        <td style="border-bottom: 1px solid black;">0%</td>
+                    </tr><tr style="border-bottom: 1px solid black;">
+                        td style="border-bottom: 1px solid black;">11</td>
+                        <td style="border-bottom: 1px solid black;">Emergency Care</td>
+                        <td style="border-bottom: 1px solid black;">Consultation</td>
+                        <td style="border-bottom: 1px solid black;">0</td>
+                        <td style="border-bottom: 1px solid black;">0%</td>
+                    </tr><tr style="border-bottom: 1px solid black;">
+                        td style="border-bottom: 1px solid black;">12</td>
+                        <td style="border-bottom: 1px solid black;">X-ray and Diagnostic Imaging</td>
+                        <td style="border-bottom: 1px solid black;">Laboratory</td>
+                        <td style="border-bottom: 1px solid black;">0</td>
+                        <td style="border-bottom: 1px solid black;">0%</td>
+                    </tr><tr style="border-bottom: 1px solid black;">
+                        td style="border-bottom: 1px solid black;">13</td>
+                        <td style="border-bottom: 1px solid black;">Laboratory Testing</td>
+                        <td style="border-bottom: 1px solid black;">Laboratory</td>
+                        <td style="border-bottom: 1px solid black;">0</td>
+                        <td style="border-bottom: 1px solid black;">0%</td>
+                    </tr></table>', true, false, true, false, '')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReportController->pdf_cases()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportController))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\capstone\\public\\index.php')
+CRITICAL - 2025-09-24 05:08:13 --> ErrorException: Undefined array key "cols"
+[Method: GET, Route: clinic/pdf/common-cases]
+in VENDORPATH\tecnickcom\tcpdf\tcpdf.php on line 16703.
+ 1 VENDORPATH\tecnickcom\tcpdf\tcpdf.php(16703): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "cols"', 'C:\\xampp\\htdocs\\capstone\\vendor\\tecnickcom\\tcpdf\\tcpdf.php', 16703)
+ 2 VENDORPATH\tecnickcom\tcpdf\tcpdf.php(17464): TCPDF->getHtmlDomArray('<table border="0" cellpadding="5"><tr style="background-color:#191970; font-weight:bold; color:white;"><th width="5%">No.<marker style="font-size:0"/></th><th width="30%">Service<marker style="font-size:0"/></th><th width="30%">Category<marker style="font-size:0"/></th><th width="20%">No. Conducted<marker style="font-size:0"/></th> th width="15%">Percentage<marker style="font-size:0"/></th></tr><tr style="border-bottom: 1px solid black;">&nbsp; td style="border-bottom: 1px solid black;">1<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">Deworming<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">Deworming<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">12<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">0%<marker style="font-size:0"/></td></tr><tr style="border-bottom: 1px solid black;">&nbsp; td style="border-bottom: 1px solid black;">2<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">6 in 1 vaccine<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">Vaccination<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">7<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">0%<marker style="font-size:0"/></td></tr><tr style="border-bottom: 1px solid black;">&nbsp; td style="border-bottom: 1px solid black;">3<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">General Check-up<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">Consultation<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">4<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">0%<marker style="font-size:0"/></td></tr><tr style="border-bottom: 1px solid black;">&nbsp; td style="border-bottom: 1px solid black;">4<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">Dental Cleaning<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">Treatment<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">1<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">0%<marker style="font-size:0"/></td></tr><tr style="border-bottom: 1px solid black;">&nbsp; td style="border-bottom: 1px solid black;">5<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">Soft Tissue Surgery<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">Surgery<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">1<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">0%<marker style="font-size:0"/></td></tr><tr style="border-bottom: 1px solid black;">&nbsp; td style="border-bottom: 1px solid black;">6<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">Full-Service Grooming<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">Grooming<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">1<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">0%<marker style="font-size:0"/></td></tr><tr style="border-bottom: 1px solid black;">&nbsp; td style="border-bottom: 1px solid black;">7<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">Mohawk Cut<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">Grooming<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">0<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">0%<marker style="font-size:0"/></td></tr><tr style="border-bottom: 1px solid black;">&nbsp; td style="border-bottom: 1px solid black;">8<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">5 in 1 Vaccination<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">Vaccination<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">0<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">0%<marker style="font-size:0"/></td></tr><tr style="border-bottom: 1px solid black;">&nbsp; td style="border-bottom: 1px solid black;">9<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">Spay and Neuter Surgery<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">Laboratory<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">0<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">0%<marker style="font-size:0"/></td></tr><tr style="border-bottom: 1px solid black;">&nbsp; td style="border-bottom: 1px solid black;">10<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">Microchipping<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">Surgery<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">0<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">0%<marker style="font-size:0"/></td></tr><tr style="border-bottom: 1px solid black;">&nbsp; td style="border-bottom: 1px solid black;">11<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">Emergency Care<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">Consultation<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">0<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">0%<marker style="font-size:0"/></td></tr><tr style="border-bottom: 1px solid black;">&nbsp; td style="border-bottom: 1px solid black;">12<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">X-ray and Diagnostic Imaging<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">Laboratory<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">0<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">0%<marker style="font-size:0"/></td></tr><tr style="border-bottom: 1px solid black;">&nbsp; td style="border-bottom: 1px solid black;">13<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">Laboratory Testing<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">Laboratory<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">0<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">0%<marker style="font-size:0"/></td></tr></table>')
+ 3 APPPATH\Controllers\ReportController.php(352): TCPDF->writeHTML('<table border="0" cellpadding="5">
+                    <tr style="background-color:#191970; font-weight:bold; color:white;">
+                        <th width="5%">No.</th>
+                        <th width="30%">Service</th>
+                        <th width="30%">Category</th>
+                        <th width="20%">No. Conducted</th>
+                        th width="15%">Percentage</th>
+                    </tr><tr style="border-bottom: 1px solid black;">
+                        td style="border-bottom: 1px solid black;">1</td>
+                        <td style="border-bottom: 1px solid black;">Deworming</td>
+                        <td style="border-bottom: 1px solid black;">Deworming</td>
+                        <td style="border-bottom: 1px solid black;">12</td>
+                        <td style="border-bottom: 1px solid black;">0%</td>
+                    </tr><tr style="border-bottom: 1px solid black;">
+                        td style="border-bottom: 1px solid black;">2</td>
+                        <td style="border-bottom: 1px solid black;">6 in  1 vaccine</td>
+                        <td style="border-bottom: 1px solid black;">Vaccination</td>
+                        <td style="border-bottom: 1px solid black;">7</td>
+                        <td style="border-bottom: 1px solid black;">0%</td>
+                    </tr><tr style="border-bottom: 1px solid black;">
+                        td style="border-bottom: 1px solid black;">3</td>
+                        <td style="border-bottom: 1px solid black;">General Check-up</td>
+                        <td style="border-bottom: 1px solid black;">Consultation</td>
+                        <td style="border-bottom: 1px solid black;">4</td>
+                        <td style="border-bottom: 1px solid black;">0%</td>
+                    </tr><tr style="border-bottom: 1px solid black;">
+                        td style="border-bottom: 1px solid black;">4</td>
+                        <td style="border-bottom: 1px solid black;">Dental Cleaning</td>
+                        <td style="border-bottom: 1px solid black;">Treatment</td>
+                        <td style="border-bottom: 1px solid black;">1</td>
+                        <td style="border-bottom: 1px solid black;">0%</td>
+                    </tr><tr style="border-bottom: 1px solid black;">
+                        td style="border-bottom: 1px solid black;">5</td>
+                        <td style="border-bottom: 1px solid black;">Soft Tissue Surgery</td>
+                        <td style="border-bottom: 1px solid black;">Surgery</td>
+                        <td style="border-bottom: 1px solid black;">1</td>
+                        <td style="border-bottom: 1px solid black;">0%</td>
+                    </tr><tr style="border-bottom: 1px solid black;">
+                        td style="border-bottom: 1px solid black;">6</td>
+                        <td style="border-bottom: 1px solid black;">Full-Service Grooming</td>
+                        <td style="border-bottom: 1px solid black;">Grooming</td>
+                        <td style="border-bottom: 1px solid black;">1</td>
+                        <td style="border-bottom: 1px solid black;">0%</td>
+                    </tr><tr style="border-bottom: 1px solid black;">
+                        td style="border-bottom: 1px solid black;">7</td>
+                        <td style="border-bottom: 1px solid black;">Mohawk Cut</td>
+                        <td style="border-bottom: 1px solid black;">Grooming</td>
+                        <td style="border-bottom: 1px solid black;">0</td>
+                        <td style="border-bottom: 1px solid black;">0%</td>
+                    </tr><tr style="border-bottom: 1px solid black;">
+                        td style="border-bottom: 1px solid black;">8</td>
+                        <td style="border-bottom: 1px solid black;">5 in 1 Vaccination</td>
+                        <td style="border-bottom: 1px solid black;">Vaccination</td>
+                        <td style="border-bottom: 1px solid black;">0</td>
+                        <td style="border-bottom: 1px solid black;">0%</td>
+                    </tr><tr style="border-bottom: 1px solid black;">
+                        td style="border-bottom: 1px solid black;">9</td>
+                        <td style="border-bottom: 1px solid black;">Spay and Neuter Surgery</td>
+                        <td style="border-bottom: 1px solid black;">Laboratory</td>
+                        <td style="border-bottom: 1px solid black;">0</td>
+                        <td style="border-bottom: 1px solid black;">0%</td>
+                    </tr><tr style="border-bottom: 1px solid black;">
+                        td style="border-bottom: 1px solid black;">10</td>
+                        <td style="border-bottom: 1px solid black;">Microchipping</td>
+                        <td style="border-bottom: 1px solid black;">Surgery</td>
+                        <td style="border-bottom: 1px solid black;">0</td>
+                        <td style="border-bottom: 1px solid black;">0%</td>
+                    </tr><tr style="border-bottom: 1px solid black;">
+                        td style="border-bottom: 1px solid black;">11</td>
+                        <td style="border-bottom: 1px solid black;">Emergency Care</td>
+                        <td style="border-bottom: 1px solid black;">Consultation</td>
+                        <td style="border-bottom: 1px solid black;">0</td>
+                        <td style="border-bottom: 1px solid black;">0%</td>
+                    </tr><tr style="border-bottom: 1px solid black;">
+                        td style="border-bottom: 1px solid black;">12</td>
+                        <td style="border-bottom: 1px solid black;">X-ray and Diagnostic Imaging</td>
+                        <td style="border-bottom: 1px solid black;">Laboratory</td>
+                        <td style="border-bottom: 1px solid black;">0</td>
+                        <td style="border-bottom: 1px solid black;">0%</td>
+                    </tr><tr style="border-bottom: 1px solid black;">
+                        td style="border-bottom: 1px solid black;">13</td>
+                        <td style="border-bottom: 1px solid black;">Laboratory Testing</td>
+                        <td style="border-bottom: 1px solid black;">Laboratory</td>
+                        <td style="border-bottom: 1px solid black;">0</td>
+                        <td style="border-bottom: 1px solid black;">0%</td>
+                    </tr></table>', true, false, true, false, '')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReportController->pdf_cases()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportController))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\capstone\\public\\index.php')
+CRITICAL - 2025-09-24 05:09:39 --> ErrorException: Undefined array key "cols"
+[Method: GET, Route: clinic/pdf/common-cases]
+in VENDORPATH\tecnickcom\tcpdf\tcpdf.php on line 16703.
+ 1 VENDORPATH\tecnickcom\tcpdf\tcpdf.php(16703): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "cols"', 'C:\\xampp\\htdocs\\capstone\\vendor\\tecnickcom\\tcpdf\\tcpdf.php', 16703)
+ 2 VENDORPATH\tecnickcom\tcpdf\tcpdf.php(17464): TCPDF->getHtmlDomArray('<table border="0" cellpadding="5"><tr style="background-color:#191970; font-weight:bold; color:white;"><th width="5%">No.<marker style="font-size:0"/></th><th width="30%">Service<marker style="font-size:0"/></th><th width="30%">Category<marker style="font-size:0"/></th><th width="20%">No. Conducted<marker style="font-size:0"/></th> th width="15%">Percentage<marker style="font-size:0"/></th></tr><tr style="border-bottom: 1px solid black;">&nbsp; td style="border-bottom: 1px solid black;">1<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">Deworming<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">Deworming<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">12<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">0%<marker style="font-size:0"/></td></tr><tr style="border-bottom: 1px solid black;">&nbsp; td style="border-bottom: 1px solid black;">2<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">6 in 1 vaccine<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">Vaccination<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">7<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">0%<marker style="font-size:0"/></td></tr><tr style="border-bottom: 1px solid black;">&nbsp; td style="border-bottom: 1px solid black;">3<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">General Check-up<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">Consultation<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">4<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">0%<marker style="font-size:0"/></td></tr><tr style="border-bottom: 1px solid black;">&nbsp; td style="border-bottom: 1px solid black;">4<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">Dental Cleaning<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">Treatment<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">1<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">0%<marker style="font-size:0"/></td></tr><tr style="border-bottom: 1px solid black;">&nbsp; td style="border-bottom: 1px solid black;">5<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">Soft Tissue Surgery<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">Surgery<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">1<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">0%<marker style="font-size:0"/></td></tr><tr style="border-bottom: 1px solid black;">&nbsp; td style="border-bottom: 1px solid black;">6<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">Full-Service Grooming<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">Grooming<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">1<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">0%<marker style="font-size:0"/></td></tr><tr style="border-bottom: 1px solid black;">&nbsp; td style="border-bottom: 1px solid black;">7<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">Mohawk Cut<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">Grooming<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">0<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">0%<marker style="font-size:0"/></td></tr><tr style="border-bottom: 1px solid black;">&nbsp; td style="border-bottom: 1px solid black;">8<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">5 in 1 Vaccination<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">Vaccination<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">0<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">0%<marker style="font-size:0"/></td></tr><tr style="border-bottom: 1px solid black;">&nbsp; td style="border-bottom: 1px solid black;">9<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">Spay and Neuter Surgery<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">Laboratory<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">0<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">0%<marker style="font-size:0"/></td></tr><tr style="border-bottom: 1px solid black;">&nbsp; td style="border-bottom: 1px solid black;">10<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">Microchipping<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">Surgery<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">0<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">0%<marker style="font-size:0"/></td></tr><tr style="border-bottom: 1px solid black;">&nbsp; td style="border-bottom: 1px solid black;">11<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">Emergency Care<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">Consultation<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">0<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">0%<marker style="font-size:0"/></td></tr><tr style="border-bottom: 1px solid black;">&nbsp; td style="border-bottom: 1px solid black;">12<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">X-ray and Diagnostic Imaging<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">Laboratory<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">0<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">0%<marker style="font-size:0"/></td></tr><tr style="border-bottom: 1px solid black;">&nbsp; td style="border-bottom: 1px solid black;">13<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">Laboratory Testing<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">Laboratory<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">0<marker style="font-size:0"/></td><td style="border-bottom: 1px solid black;">0%<marker style="font-size:0"/></td></tr></table>')
+ 3 APPPATH\Controllers\ReportController.php(352): TCPDF->writeHTML('<table border="0" cellpadding="5">
+                    <tr style="background-color:#191970; font-weight:bold; color:white;">
+                        <th width="5%">No.</th>
+                        <th width="30%">Service</th>
+                        <th width="30%">Category</th>
+                        <th width="20%">No. Conducted</th>
+                        th width="15%">Percentage</th>
+                    </tr><tr style="border-bottom: 1px solid black;">
+                        td style="border-bottom: 1px solid black;">1</td>
+                        <td style="border-bottom: 1px solid black;">Deworming</td>
+                        <td style="border-bottom: 1px solid black;">Deworming</td>
+                        <td style="border-bottom: 1px solid black;">12</td>
+                        <td style="border-bottom: 1px solid black;">0%</td>
+                    </tr><tr style="border-bottom: 1px solid black;">
+                        td style="border-bottom: 1px solid black;">2</td>
+                        <td style="border-bottom: 1px solid black;">6 in  1 vaccine</td>
+                        <td style="border-bottom: 1px solid black;">Vaccination</td>
+                        <td style="border-bottom: 1px solid black;">7</td>
+                        <td style="border-bottom: 1px solid black;">0%</td>
+                    </tr><tr style="border-bottom: 1px solid black;">
+                        td style="border-bottom: 1px solid black;">3</td>
+                        <td style="border-bottom: 1px solid black;">General Check-up</td>
+                        <td style="border-bottom: 1px solid black;">Consultation</td>
+                        <td style="border-bottom: 1px solid black;">4</td>
+                        <td style="border-bottom: 1px solid black;">0%</td>
+                    </tr><tr style="border-bottom: 1px solid black;">
+                        td style="border-bottom: 1px solid black;">4</td>
+                        <td style="border-bottom: 1px solid black;">Dental Cleaning</td>
+                        <td style="border-bottom: 1px solid black;">Treatment</td>
+                        <td style="border-bottom: 1px solid black;">1</td>
+                        <td style="border-bottom: 1px solid black;">0%</td>
+                    </tr><tr style="border-bottom: 1px solid black;">
+                        td style="border-bottom: 1px solid black;">5</td>
+                        <td style="border-bottom: 1px solid black;">Soft Tissue Surgery</td>
+                        <td style="border-bottom: 1px solid black;">Surgery</td>
+                        <td style="border-bottom: 1px solid black;">1</td>
+                        <td style="border-bottom: 1px solid black;">0%</td>
+                    </tr><tr style="border-bottom: 1px solid black;">
+                        td style="border-bottom: 1px solid black;">6</td>
+                        <td style="border-bottom: 1px solid black;">Full-Service Grooming</td>
+                        <td style="border-bottom: 1px solid black;">Grooming</td>
+                        <td style="border-bottom: 1px solid black;">1</td>
+                        <td style="border-bottom: 1px solid black;">0%</td>
+                    </tr><tr style="border-bottom: 1px solid black;">
+                        td style="border-bottom: 1px solid black;">7</td>
+                        <td style="border-bottom: 1px solid black;">Mohawk Cut</td>
+                        <td style="border-bottom: 1px solid black;">Grooming</td>
+                        <td style="border-bottom: 1px solid black;">0</td>
+                        <td style="border-bottom: 1px solid black;">0%</td>
+                    </tr><tr style="border-bottom: 1px solid black;">
+                        td style="border-bottom: 1px solid black;">8</td>
+                        <td style="border-bottom: 1px solid black;">5 in 1 Vaccination</td>
+                        <td style="border-bottom: 1px solid black;">Vaccination</td>
+                        <td style="border-bottom: 1px solid black;">0</td>
+                        <td style="border-bottom: 1px solid black;">0%</td>
+                    </tr><tr style="border-bottom: 1px solid black;">
+                        td style="border-bottom: 1px solid black;">9</td>
+                        <td style="border-bottom: 1px solid black;">Spay and Neuter Surgery</td>
+                        <td style="border-bottom: 1px solid black;">Laboratory</td>
+                        <td style="border-bottom: 1px solid black;">0</td>
+                        <td style="border-bottom: 1px solid black;">0%</td>
+                    </tr><tr style="border-bottom: 1px solid black;">
+                        td style="border-bottom: 1px solid black;">10</td>
+                        <td style="border-bottom: 1px solid black;">Microchipping</td>
+                        <td style="border-bottom: 1px solid black;">Surgery</td>
+                        <td style="border-bottom: 1px solid black;">0</td>
+                        <td style="border-bottom: 1px solid black;">0%</td>
+                    </tr><tr style="border-bottom: 1px solid black;">
+                        td style="border-bottom: 1px solid black;">11</td>
+                        <td style="border-bottom: 1px solid black;">Emergency Care</td>
+                        <td style="border-bottom: 1px solid black;">Consultation</td>
+                        <td style="border-bottom: 1px solid black;">0</td>
+                        <td style="border-bottom: 1px solid black;">0%</td>
+                    </tr><tr style="border-bottom: 1px solid black;">
+                        td style="border-bottom: 1px solid black;">12</td>
+                        <td style="border-bottom: 1px solid black;">X-ray and Diagnostic Imaging</td>
+                        <td style="border-bottom: 1px solid black;">Laboratory</td>
+                        <td style="border-bottom: 1px solid black;">0</td>
+                        <td style="border-bottom: 1px solid black;">0%</td>
+                    </tr><tr style="border-bottom: 1px solid black;">
+                        td style="border-bottom: 1px solid black;">13</td>
+                        <td style="border-bottom: 1px solid black;">Laboratory Testing</td>
+                        <td style="border-bottom: 1px solid black;">Laboratory</td>
+                        <td style="border-bottom: 1px solid black;">0</td>
+                        <td style="border-bottom: 1px solid black;">0%</td>
+                    </tr></table>', true, false, true, false, '')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReportController->pdf_cases()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportController))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\capstone\\public\\index.php')
+DEBUG - 2025-09-24 05:22:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 05:23:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 05:23:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 06:01:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 06:03:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 06:03:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 06:03:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 06:03:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 06:04:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 06:04:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 06:04:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 06:07:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 06:10:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 06:10:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 06:10:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 06:10:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 06:11:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 06:11:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 06:11:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 06:12:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 06:12:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 06:12:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 06:12:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 06:16:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 06:19:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 06:19:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 06:19:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 06:21:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 06:23:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 06:23:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 06:25:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-09-24 06:25:28 --> ErrorException: Undefined array key "prodType"
+[Method: GET, Route: clinic/pdf/expiring]
+in APPPATH\Controllers\ReportController.php on line 551.
+ 1 APPPATH\Controllers\ReportController.php(551): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "prodType"', 'C:\\xampp\\htdocs\\capstone\\app\\Controllers\\ReportController.php', 551)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReportController->pdf_expiring()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportController))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\capstone\\public\\index.php')
+DEBUG - 2025-09-24 06:26:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 06:35:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 06:35:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 06:35:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 06:35:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 06:35:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 06:35:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 06:35:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 06:35:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 06:35:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 06:35:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 06:35:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 06:36:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 06:36:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 06:36:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 06:37:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 06:37:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 06:37:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 06:37:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 07:54:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 07:54:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 07:54:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 08:05:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-09-24 08:05:23 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'as ct, MONTH(created_at) as mt
+FROM `service_conducted`
+GROUP BY MONTH(create...' at line 1 in C:\xampp\htdocs\capstone\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp\htdocs\capstone\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT COUNT(DA...', 0)
+#1 C:\xampp\htdocs\capstone\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(DA...')
+#2 C:\xampp\htdocs\capstone\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(DA...')
+#3 C:\xampp\htdocs\capstone\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(DA...', Array, false)
+#4 C:\xampp\htdocs\capstone\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\capstone\system\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\xampp\htdocs\capstone\app\Controllers\ReportController.php(95): CodeIgniter\BaseModel->findAll()
+#7 C:\xampp\htdocs\capstone\system\CodeIgniter.php(933): App\Controllers\ReportController->reports()
+#8 C:\xampp\htdocs\capstone\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportController))
+#9 C:\xampp\htdocs\capstone\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\capstone\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp\htdocs\capstone\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\xampp\htdocs\capstone\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 C:\xampp\htdocs\capstone\system\rewrite.php(44): require_once('C:\\xampp\\htdocs...')
+#14 {main}
+CRITICAL - 2025-09-24 08:05:23 --> CodeIgniter\Database\Exceptions\DatabaseException: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'as ct, MONTH(created_at) as mt
+FROM `service_conducted`
+GROUP BY MONTH(create...' at line 1
+[Method: GET, Route: owner/reports]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(DATE(created_at) as ct, MONTH(created_at) as mt
+FROM `service_conducted`
+GROUP BY MONTH(created_at)
+ORDER BY MONTH(created_at) ASC', [], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\ReportController.php(95): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReportController->reports()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportController))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\capstone\\public\\index.php')
+CRITICAL - 2025-09-24 08:05:23 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'as ct, MONTH(created_at) as mt
+FROM `service_conducted`
+GROUP BY MONTH(create...' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(DATE(created_at) as ct, MONTH(created_at) as mt
+FROM `service_conducted`
+GROUP BY MONTH(created_at)
+ORDER BY MONTH(created_at) ASC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(DATE(created_at) as ct, MONTH(created_at) as mt
+FROM `service_conducted`
+GROUP BY MONTH(created_at)
+ORDER BY MONTH(created_at) ASC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(DATE(created_at) as ct, MONTH(created_at) as mt
+FROM `service_conducted`
+GROUP BY MONTH(created_at)
+ORDER BY MONTH(created_at) ASC', [], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Controllers\ReportController.php(95): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReportController->reports()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportController))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\capstone\\public\\index.php')
+CRITICAL - 2025-09-24 08:05:23 --> [Caused by] mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'as ct, MONTH(created_at) as mt
+FROM `service_conducted`
+GROUP BY MONTH(create...' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT COUNT(DATE(created_at) as ct, MONTH(created_at) as mt
+FROM `service_conducted`
+GROUP BY MONTH(created_at)
+ORDER BY MONTH(created_at) ASC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(DATE(created_at) as ct, MONTH(created_at) as mt
+FROM `service_conducted`
+GROUP BY MONTH(created_at)
+ORDER BY MONTH(created_at) ASC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(DATE(created_at) as ct, MONTH(created_at) as mt
+FROM `service_conducted`
+GROUP BY MONTH(created_at)
+ORDER BY MONTH(created_at) ASC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(DATE(created_at) as ct, MONTH(created_at) as mt
+FROM `service_conducted`
+GROUP BY MONTH(created_at)
+ORDER BY MONTH(created_at) ASC', [], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\ReportController.php(95): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReportController->reports()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportController))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\capstone\\public\\index.php')
+DEBUG - 2025-09-24 08:05:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-09-24 08:05:57 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'as ct, MONTH(created_at) as mt
+FROM `service_conducted`
+GROUP BY MONTH(create...' at line 1 in C:\xampp\htdocs\capstone\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp\htdocs\capstone\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT COUNT(DA...', 0)
+#1 C:\xampp\htdocs\capstone\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(DA...')
+#2 C:\xampp\htdocs\capstone\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(DA...')
+#3 C:\xampp\htdocs\capstone\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(DA...', Array, false)
+#4 C:\xampp\htdocs\capstone\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\capstone\system\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\xampp\htdocs\capstone\app\Controllers\ReportController.php(95): CodeIgniter\BaseModel->findAll()
+#7 C:\xampp\htdocs\capstone\system\CodeIgniter.php(933): App\Controllers\ReportController->reports()
+#8 C:\xampp\htdocs\capstone\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportController))
+#9 C:\xampp\htdocs\capstone\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\capstone\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp\htdocs\capstone\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\xampp\htdocs\capstone\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 C:\xampp\htdocs\capstone\system\rewrite.php(44): require_once('C:\\xampp\\htdocs...')
+#14 {main}
+CRITICAL - 2025-09-24 08:05:57 --> CodeIgniter\Database\Exceptions\DatabaseException: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'as ct, MONTH(created_at) as mt
+FROM `service_conducted`
+GROUP BY MONTH(create...' at line 1
+[Method: GET, Route: owner/reports]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(DATE(created_at) as ct, MONTH(created_at) as mt
+FROM `service_conducted`
+GROUP BY MONTH(created_at)
+ORDER BY MONTH(created_at) ASC', [], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\ReportController.php(95): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReportController->reports()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportController))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\capstone\\public\\index.php')
+CRITICAL - 2025-09-24 08:05:57 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'as ct, MONTH(created_at) as mt
+FROM `service_conducted`
+GROUP BY MONTH(create...' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(DATE(created_at) as ct, MONTH(created_at) as mt
+FROM `service_conducted`
+GROUP BY MONTH(created_at)
+ORDER BY MONTH(created_at) ASC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(DATE(created_at) as ct, MONTH(created_at) as mt
+FROM `service_conducted`
+GROUP BY MONTH(created_at)
+ORDER BY MONTH(created_at) ASC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(DATE(created_at) as ct, MONTH(created_at) as mt
+FROM `service_conducted`
+GROUP BY MONTH(created_at)
+ORDER BY MONTH(created_at) ASC', [], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Controllers\ReportController.php(95): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReportController->reports()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportController))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\capstone\\public\\index.php')
+CRITICAL - 2025-09-24 08:05:57 --> [Caused by] mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'as ct, MONTH(created_at) as mt
+FROM `service_conducted`
+GROUP BY MONTH(create...' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT COUNT(DATE(created_at) as ct, MONTH(created_at) as mt
+FROM `service_conducted`
+GROUP BY MONTH(created_at)
+ORDER BY MONTH(created_at) ASC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(DATE(created_at) as ct, MONTH(created_at) as mt
+FROM `service_conducted`
+GROUP BY MONTH(created_at)
+ORDER BY MONTH(created_at) ASC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(DATE(created_at) as ct, MONTH(created_at) as mt
+FROM `service_conducted`
+GROUP BY MONTH(created_at)
+ORDER BY MONTH(created_at) ASC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(DATE(created_at) as ct, MONTH(created_at) as mt
+FROM `service_conducted`
+GROUP BY MONTH(created_at)
+ORDER BY MONTH(created_at) ASC', [], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\ReportController.php(95): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReportController->reports()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportController))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\capstone\\public\\index.php')
+DEBUG - 2025-09-24 08:05:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-09-24 08:05:58 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'as ct, MONTH(created_at) as mt
+FROM `service_conducted`
+GROUP BY MONTH(create...' at line 1 in C:\xampp\htdocs\capstone\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp\htdocs\capstone\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT COUNT(DA...', 0)
+#1 C:\xampp\htdocs\capstone\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(DA...')
+#2 C:\xampp\htdocs\capstone\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(DA...')
+#3 C:\xampp\htdocs\capstone\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(DA...', Array, false)
+#4 C:\xampp\htdocs\capstone\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\capstone\system\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\xampp\htdocs\capstone\app\Controllers\ReportController.php(95): CodeIgniter\BaseModel->findAll()
+#7 C:\xampp\htdocs\capstone\system\CodeIgniter.php(933): App\Controllers\ReportController->reports()
+#8 C:\xampp\htdocs\capstone\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportController))
+#9 C:\xampp\htdocs\capstone\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\capstone\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp\htdocs\capstone\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\xampp\htdocs\capstone\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 C:\xampp\htdocs\capstone\system\rewrite.php(44): require_once('C:\\xampp\\htdocs...')
+#14 {main}
+CRITICAL - 2025-09-24 08:05:58 --> CodeIgniter\Database\Exceptions\DatabaseException: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'as ct, MONTH(created_at) as mt
+FROM `service_conducted`
+GROUP BY MONTH(create...' at line 1
+[Method: GET, Route: owner/reports]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(DATE(created_at) as ct, MONTH(created_at) as mt
+FROM `service_conducted`
+GROUP BY MONTH(created_at)
+ORDER BY MONTH(created_at) ASC', [], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\ReportController.php(95): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReportController->reports()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportController))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\capstone\\public\\index.php')
+CRITICAL - 2025-09-24 08:05:58 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'as ct, MONTH(created_at) as mt
+FROM `service_conducted`
+GROUP BY MONTH(create...' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(DATE(created_at) as ct, MONTH(created_at) as mt
+FROM `service_conducted`
+GROUP BY MONTH(created_at)
+ORDER BY MONTH(created_at) ASC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(DATE(created_at) as ct, MONTH(created_at) as mt
+FROM `service_conducted`
+GROUP BY MONTH(created_at)
+ORDER BY MONTH(created_at) ASC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(DATE(created_at) as ct, MONTH(created_at) as mt
+FROM `service_conducted`
+GROUP BY MONTH(created_at)
+ORDER BY MONTH(created_at) ASC', [], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Controllers\ReportController.php(95): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReportController->reports()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportController))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\capstone\\public\\index.php')
+CRITICAL - 2025-09-24 08:05:58 --> [Caused by] mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'as ct, MONTH(created_at) as mt
+FROM `service_conducted`
+GROUP BY MONTH(create...' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT COUNT(DATE(created_at) as ct, MONTH(created_at) as mt
+FROM `service_conducted`
+GROUP BY MONTH(created_at)
+ORDER BY MONTH(created_at) ASC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(DATE(created_at) as ct, MONTH(created_at) as mt
+FROM `service_conducted`
+GROUP BY MONTH(created_at)
+ORDER BY MONTH(created_at) ASC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(DATE(created_at) as ct, MONTH(created_at) as mt
+FROM `service_conducted`
+GROUP BY MONTH(created_at)
+ORDER BY MONTH(created_at) ASC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(DATE(created_at) as ct, MONTH(created_at) as mt
+FROM `service_conducted`
+GROUP BY MONTH(created_at)
+ORDER BY MONTH(created_at) ASC', [], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\ReportController.php(95): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReportController->reports()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportController))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\capstone\\public\\index.php')
+DEBUG - 2025-09-24 08:05:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-09-24 08:05:59 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'as ct, MONTH(created_at) as mt
+FROM `service_conducted`
+GROUP BY MONTH(create...' at line 1 in C:\xampp\htdocs\capstone\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp\htdocs\capstone\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT COUNT(DA...', 0)
+#1 C:\xampp\htdocs\capstone\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(DA...')
+#2 C:\xampp\htdocs\capstone\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(DA...')
+#3 C:\xampp\htdocs\capstone\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(DA...', Array, false)
+#4 C:\xampp\htdocs\capstone\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\capstone\system\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\xampp\htdocs\capstone\app\Controllers\ReportController.php(95): CodeIgniter\BaseModel->findAll()
+#7 C:\xampp\htdocs\capstone\system\CodeIgniter.php(933): App\Controllers\ReportController->reports()
+#8 C:\xampp\htdocs\capstone\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportController))
+#9 C:\xampp\htdocs\capstone\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\capstone\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp\htdocs\capstone\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\xampp\htdocs\capstone\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 C:\xampp\htdocs\capstone\system\rewrite.php(44): require_once('C:\\xampp\\htdocs...')
+#14 {main}
+CRITICAL - 2025-09-24 08:05:59 --> CodeIgniter\Database\Exceptions\DatabaseException: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'as ct, MONTH(created_at) as mt
+FROM `service_conducted`
+GROUP BY MONTH(create...' at line 1
+[Method: GET, Route: owner/reports]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(DATE(created_at) as ct, MONTH(created_at) as mt
+FROM `service_conducted`
+GROUP BY MONTH(created_at)
+ORDER BY MONTH(created_at) ASC', [], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\ReportController.php(95): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReportController->reports()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportController))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\capstone\\public\\index.php')
+CRITICAL - 2025-09-24 08:05:59 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'as ct, MONTH(created_at) as mt
+FROM `service_conducted`
+GROUP BY MONTH(create...' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(DATE(created_at) as ct, MONTH(created_at) as mt
+FROM `service_conducted`
+GROUP BY MONTH(created_at)
+ORDER BY MONTH(created_at) ASC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(DATE(created_at) as ct, MONTH(created_at) as mt
+FROM `service_conducted`
+GROUP BY MONTH(created_at)
+ORDER BY MONTH(created_at) ASC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(DATE(created_at) as ct, MONTH(created_at) as mt
+FROM `service_conducted`
+GROUP BY MONTH(created_at)
+ORDER BY MONTH(created_at) ASC', [], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Controllers\ReportController.php(95): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReportController->reports()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportController))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\capstone\\public\\index.php')
+CRITICAL - 2025-09-24 08:05:59 --> [Caused by] mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'as ct, MONTH(created_at) as mt
+FROM `service_conducted`
+GROUP BY MONTH(create...' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT COUNT(DATE(created_at) as ct, MONTH(created_at) as mt
+FROM `service_conducted`
+GROUP BY MONTH(created_at)
+ORDER BY MONTH(created_at) ASC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(DATE(created_at) as ct, MONTH(created_at) as mt
+FROM `service_conducted`
+GROUP BY MONTH(created_at)
+ORDER BY MONTH(created_at) ASC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(DATE(created_at) as ct, MONTH(created_at) as mt
+FROM `service_conducted`
+GROUP BY MONTH(created_at)
+ORDER BY MONTH(created_at) ASC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(DATE(created_at) as ct, MONTH(created_at) as mt
+FROM `service_conducted`
+GROUP BY MONTH(created_at)
+ORDER BY MONTH(created_at) ASC', [], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\ReportController.php(95): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReportController->reports()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportController))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\capstone\\public\\index.php')
+DEBUG - 2025-09-24 08:07:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 08:07:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 08:07:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 08:08:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 08:08:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 08:12:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 08:18:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 08:18:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-09-24 08:18:41 --> ErrorException: Undefined variable $tot
+[Method: GET, Route: owner/reports]
+in APPPATH\Views\clinic\reports.php on line 151.
+ 1 APPPATH\Views\clinic\reports.php(151): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $tot', 'C:\\xampp\\htdocs\\capstone\\app\\Views\\clinic\\reports.php', 151)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp\\htdocs\\capstone\\app\\Views\\clinic\\reports.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('clinic/reports', [], true)
+ 5 APPPATH\Controllers\ReportController.php(101): view('clinic/reports', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReportController->reports()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\capstone\\public\\index.php')
+DEBUG - 2025-09-24 08:18:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 08:23:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 08:23:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 08:23:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 08:23:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 08:23:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-09-24 08:23:52 --> TypeError: array_push(): Argument #1 ($array) must be of type array, null given
+[Method: GET, Route: clinic/pdf/report]
+in VENDORPATH\tecnickcom\tcpdf\tcpdf.php on line 18457.
+ 1 VENDORPATH\tecnickcom\tcpdf\tcpdf.php(18457): array_push(null, [...])
+ 2 APPPATH\Controllers\ReportController.php(284): TCPDF->writeHTML('<table border="1" cellpadding="5">
+                    <tr style="background-color:#2563EB; font-weight:bold; color:white;">
+                        <th width="30%">Month</th>
+                        <th width="40%">Number Conducted</th>
+                        <th width="30%">Percentage</th>
+                    </tr><td colspan=5 style="border-bottom: 1px solid black;">No results found!</td></table>', true, false, true, false, 'C')
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReportController->pdf_report()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportController))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\capstone\\public\\index.php')
+DEBUG - 2025-09-24 08:24:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-09-24 08:24:21 --> ErrorException: Undefined array key "conducts"
+[Method: GET, Route: clinic/pdf/report]
+in APPPATH\Controllers\ReportController.php on line 275.
+ 1 APPPATH\Controllers\ReportController.php(275): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "conducts"', 'C:\\xampp\\htdocs\\capstone\\app\\Controllers\\ReportController.php', 275)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReportController->pdf_report()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportController))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\capstone\\public\\index.php')
+DEBUG - 2025-09-24 08:24:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-09-24 08:24:22 --> ErrorException: Undefined array key "conducts"
+[Method: GET, Route: clinic/pdf/report]
+in APPPATH\Controllers\ReportController.php on line 275.
+ 1 APPPATH\Controllers\ReportController.php(275): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "conducts"', 'C:\\xampp\\htdocs\\capstone\\app\\Controllers\\ReportController.php', 275)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReportController->pdf_report()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportController))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\capstone\\public\\index.php')
+DEBUG - 2025-09-24 08:24:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-09-24 08:24:53 --> ErrorException: Undefined array key "conducts"
+[Method: GET, Route: clinic/pdf/report]
+in APPPATH\Controllers\ReportController.php on line 272.
+ 1 APPPATH\Controllers\ReportController.php(272): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "conducts"', 'C:\\xampp\\htdocs\\capstone\\app\\Controllers\\ReportController.php', 272)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReportController->pdf_report()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportController))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\capstone\\public\\index.php')
+DEBUG - 2025-09-24 08:25:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 08:27:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 08:31:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 08:31:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 12:23:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 12:23:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 12:53:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 13:32:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 13:32:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 13:32:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-09-24 13:32:50 --> CSRF token verified.
+DEBUG - 2025-09-24 13:32:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 13:32:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-09-24 13:32:55 --> CSRF token verified.
+DEBUG - 2025-09-24 13:32:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 13:32:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 13:32:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 13:33:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 13:33:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 13:33:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 13:33:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 13:33:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 13:33:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 13:33:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 13:33:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 13:33:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 13:33:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 13:33:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 13:33:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 13:33:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-09-24 13:34:11 --> CSRF token verified.
+DEBUG - 2025-09-24 13:34:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 13:34:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-09-24 13:34:30 --> CSRF token verified.
+DEBUG - 2025-09-24 13:34:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 13:34:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 13:38:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 14:21:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 14:22:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-09-24 14:31:26 --> ErrorException: Undefined variable $month
+[Method: GET, Route: clinic-calendar]
+in APPPATH\Views\clinics_calendar.php on line 20.
+ 1 APPPATH\Views\clinics_calendar.php(20): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $month', 'C:\\xampp\\htdocs\\capstone\\app\\Views\\clinics_calendar.php', 20)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp\\htdocs\\capstone\\app\\Views\\clinics_calendar.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('clinics_calendar', [], true)
+ 5 APPPATH\Controllers\Home.php(169): view('clinics_calendar', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->clinic_calendar()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\capstone\\public\\index.php')
+CRITICAL - 2025-09-24 14:31:53 --> ErrorException: Undefined variable $month
+[Method: GET, Route: clinic-calendar]
+in APPPATH\Views\clinics_calendar.php on line 20.
+ 1 APPPATH\Views\clinics_calendar.php(20): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $month', 'C:\\xampp\\htdocs\\capstone\\app\\Views\\clinics_calendar.php', 20)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp\\htdocs\\capstone\\app\\Views\\clinics_calendar.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('clinics_calendar', [], true)
+ 5 APPPATH\Controllers\Home.php(169): view('clinics_calendar', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->clinic_calendar()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\capstone\\public\\index.php')
+CRITICAL - 2025-09-24 14:31:53 --> ErrorException: Undefined variable $month
+[Method: GET, Route: clinic-calendar]
+in APPPATH\Views\clinics_calendar.php on line 20.
+ 1 APPPATH\Views\clinics_calendar.php(20): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $month', 'C:\\xampp\\htdocs\\capstone\\app\\Views\\clinics_calendar.php', 20)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp\\htdocs\\capstone\\app\\Views\\clinics_calendar.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('clinics_calendar', [], true)
+ 5 APPPATH\Controllers\Home.php(169): view('clinics_calendar', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->clinic_calendar()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\capstone\\public\\index.php')
+CRITICAL - 2025-09-24 14:31:56 --> ErrorException: Undefined variable $month
+[Method: GET, Route: clinic-calendar]
+in APPPATH\Views\clinics_calendar.php on line 20.
+ 1 APPPATH\Views\clinics_calendar.php(20): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $month', 'C:\\xampp\\htdocs\\capstone\\app\\Views\\clinics_calendar.php', 20)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp\\htdocs\\capstone\\app\\Views\\clinics_calendar.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('clinics_calendar', [], true)
+ 5 APPPATH\Controllers\Home.php(169): view('clinics_calendar', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->clinic_calendar()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\capstone\\public\\index.php')
+DEBUG - 2025-09-24 14:43:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 14:43:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 14:43:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 14:44:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 14:44:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 14:44:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 14:44:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-24 14:46:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
